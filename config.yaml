@@ -1,0 +1,49 @@
+# RulePulse Hyperparameters & Configuration
+
+# Paths
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "models"
+  db_path: "database/rulepulse.db"
+
+# Data Pipeline
+pipeline:
+  min_orders_per_user: 10
+  base_date: "2023-01-01"
+
+# Mining / Temporal FP-Growth
+mining:
+  window_size_days: 30
+  stride_days: 7
+  min_support: 0.01
+  min_confidence: 0.3
+  decay_rate: 0.01 # lambda for exponential decay
+
+# Machine Learning Layers
+ml:
+  forecaster:
+    train_split_ratio: 0.7
+    min_history_windows: 8
+  classifier:
+    n_estimators: 200
+    max_depth: 8
+    train_split_ratio: 0.7
+  clustering:
+    umap_n_components: 2
+    umap_n_neighbors: 15
+    umap_min_dist: 0.1
+    hdbscan_min_cluster_size: 15
+    hdbscan_min_samples: 5
+  anomaly:
+    contamination: 0.05
+    n_estimators: 200
+  drift:
+    adwin_delta: 0.002
+  ranker:
+    objective: "lambdarank"
+
+# LLM
+llm:
+  model_name: "llama3" # local ollama model to use
+  max_tokens: 1000

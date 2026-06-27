@@ -1,0 +1,156 @@
+[2m2:49:53 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:49:53 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:50:14 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:50:14 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:50:16 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:50:16 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:50:17 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m2:50:17 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m3:53:27 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m3:53:27 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx:20:12)
+[2m3:57:37 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx?t=1782469657388:30:12)
+[2m3:57:37 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError fetching data: Error: Execution failed on sql '
+            SELECT 
+                r.rule_id, rw.antecedents, rw.consequents, r.action_score,
+                l.lifecycle_label,
+                c.cluster_id
+            FROM ranked_rules r
+            LEFT JOIN raw_rules rw ON r.rule_id = rw.rule_id
+            LEFT JOIN rule_lifecycle l ON r.rule_id = l.rule_id
+            LEFT JOIN rule_clusters c ON r.rule_id = c.rule_id
+            ORDER BY r.action_score DESC
+            LIMIT 10
+        ': no such column: rw.antecedents
+    at fetchData (http://127.0.0.1:5173/src/App.jsx?t=1782469657388:30:12)
